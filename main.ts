@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const sentence =
-  "Let users mint a free streak badge after three consecutive daily check-ins, then give it a personal invite link that unlocks a matching duo badge when a friend checks in for the first time.";
+  "Reward every three-day check-in streak with a collectible badge whose invite link mints a matching duo badge when a friend completes their first check-in.";
 
 mkdirSync("/output", { recursive: true });
 const artifact = "/output/entry.txt";
